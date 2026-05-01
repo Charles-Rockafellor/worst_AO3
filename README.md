@@ -1,2 +1,2 @@
 # worst_AO3
-The worst of all possible AO3s, from the worst timeline of all possible worlds.
+The worst of all possible AO3s, from the worst timeline of all possible worlds.  Initial idea was for a work skin.  Idea abandoned: cute, fun, but more of a pain in the ass to readers than a novelty.  Better: check out memorizingthedigitsofpi's site skin instead, with a visual on Tumblr at https://ao3commentoftheday.tumblr.com/post/809027161433554944/cursed-timeline-ao3-skin and the repo at https://github.com/memorizingthedigitsofpi/cursed-timeline-ao3/blob/main/works%20pages
